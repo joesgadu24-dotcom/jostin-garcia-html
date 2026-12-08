@@ -174,6 +174,31 @@ main {
     box-shadow: 0 8px 22px rgba(0, 0, 0, 0.06);
     transition: transform var(--transition), box-shadow var(--transition);
 }
+/*Imagen ampliada*/
+.producto details summary {
+    cursor: pointer;
+    list-style: none;
+}
+.producto details summary::-webkit-details-marker {
+    display: none;
+}
+.producto .producto-ampliado {
+    padding: 20px;
+}
+.producto .producto-ampliado img {
+    width: 100%;
+    max-width: 600px;
+    height: auto;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto 20px;
+}
+.producto .producto-ampliado h2 {
+    margin-bottom: 10px;
+}
+.producto .producto-ampliado p {
+    margin: 0;
+}
 .producto img {
     width: 100%;
     height: 200px;
