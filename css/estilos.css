@@ -160,6 +160,28 @@ main {
     height: 200px;
     object-fit: cover;
 }
+/* Ampliación de imágenes de la galería */
+.gallery-grid {
+    align-items: start;
+}
+
+.gallery-item summary {
+    cursor: pointer;
+    list-style: none;
+}
+
+.gallery-item summary::-webkit-details-marker {
+    display: none;
+}
+
+.gallery-grid .gallery-ampliada img {
+    width: 100%;
+    max-width: 600px;
+    height: auto;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto;
+}
 /*Productos grid (aplicado en productos.html)*/
 .productos-grid {
     display: grid;
