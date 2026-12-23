@@ -152,6 +152,7 @@ main {
     grid-template-columns: repeat(3, 1fr);
     gap: 14px;
     margin-top: 20px;
+    align-items: start;
 }
 .gallery-grid img {
     width: 100%;
@@ -161,10 +162,6 @@ main {
     object-fit: cover;
 }
 /* Ampliación de imágenes de la galería */
-.gallery-grid {
-    align-items: start;
-}
-
 .gallery-item summary {
     cursor: pointer;
     list-style: none;
