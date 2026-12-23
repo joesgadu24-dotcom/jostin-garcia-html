@@ -173,7 +173,14 @@ main {
 .gallery-item summary::-webkit-details-marker {
     display: none;
 }
+.gallery-item[open] {
+    grid-column: 1 / -1;
+}
 
+.gallery-item[open] summary img {
+    max-width: 300px;
+    margin: 0 auto;
+}
 .gallery-grid .gallery-ampliada img {
     width: 100%;
     max-width: 600px;
